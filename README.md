@@ -97,6 +97,7 @@ The bundled plugins live in [`plugins/`](plugins/). CI bundles them with esbuild
 | [`no-haptics`](plugins/no-haptics) | Disables haptic feedback and vibration across the app |
 | [`no-pending-count`](plugins/no-pending-count) | Hides the badge counts of incoming friend requests and message requests (Desktop) |
 | [`no-profile-themes`](plugins/no-profile-themes) | Strips profile themes, effects, avatar decorations, and name styles |
+| [`stream-quality`](plugins/stream-quality) | Unlocks Nitro stream resolutions and frame rates through Phoenix's Nitro override, with Staff Unlock on (Desktop) |
 | [`taptap`](plugins/taptap) | Double-tap a message to reply, or your own to edit |
 
 </details>
